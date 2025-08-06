@@ -1,0 +1,24 @@
+{
+    "empleados":[
+        {
+            "id": 1,
+            "nombre":"santiago",
+            "puesto":"freelancer"
+        },
+        {
+            "id": 2,
+            "nombre":"juan",
+            "puesto":"contador"
+        },
+        {
+            "id": 3,
+            "nombre":"mona",
+            "puesto":"frotend"
+        },
+        {
+            "id": 4,
+            "nombre":"chayo",
+            "puesto":"backend"
+        }   
+    ]
+}

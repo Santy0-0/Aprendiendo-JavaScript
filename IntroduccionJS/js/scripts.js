@@ -1,0 +1,1 @@
+alert("Hola mundo")/* Muestra un mensaje sobre la pagina web */
